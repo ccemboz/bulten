@@ -1,0 +1,78 @@
+name: Sync Google Drive & Deploy to GitHub Pages
+
+on:
+  schedule:
+    # Her gece 01:15 TRT (22:15 UTC) — 01:00 TRT'deki bülten üretiminden 15 dk sonra
+    - cron: '15 22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - 'index.html'
+      - 'assets/**'
+      - 'scripts/**'
+      - 'b/*.json'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  sync-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Bağımlılıkları yükle
+        run: pip install -r requirements.txt
+
+      - name: Google Drive'dan yeni YYYY-MM-DD.json dosyalarını çek ve indeksleri yenile
+        env:
+          GDRIVE_SERVICE_ACCOUNT_JSON: ${{ secrets.GDRIVE_SERVICE_ACCOUNT_JSON }}
+          GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
+        run: |
+          if [ -n "$GDRIVE_SERVICE_ACCOUNT_JSON" ] && [ -n "$GDRIVE_FOLDER_ID" ]; then
+            python scripts/sync_drive.py --sync
+          else
+            echo "Drive gizli anahtarları tanımlı değil; mevcut yerel b/ dosyalarıyla indeksler yenileniyor."
+            python scripts/sync_drive.py --local-rebuild
+          fi
+
+      - name: Değişen bülten ve indeks dosyalarını depoya kaydet
+        run: |
+          if [ -n "$(git status --porcelain b/ feed.xml)" ]; then
+            git config user.name "bulten-bot"
+            git config user.email "bulten-bot@users.noreply.github.com"
+            git add b/ feed.xml
+            git commit -m "Otomatik güncelleme: bülten arşivi ve RSS ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          else
+            echo "Yeni değişiklik yok."
+          fi
+
+      - name: GitHub Pages çıktısını yükle
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: sync-and-build
+    steps:
+      - name: GitHub Pages'e yayınla
+        id: deployment
+        uses: actions/deploy-pages@v4

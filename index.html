@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Motosiklet Bülteni — CCemBoz.com</title>
+  <meta name="description" content="Günlük motosiklet sektörü haber bülteni ve arşiv (TR / EN / JP)." />
+  <link rel="alternate" type="application/rss+xml" title="Motosiklet Bülteni RSS" href="feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&family=Roboto+Condensed:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./" class="brand-home" id="logoHome" aria-label="Son sayıya dön">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">CCemBoz.com <small>Bülten</small></span>
+      </a>
+
+      <div class="controls">
+        <select id="dateSelect" class="ctrl-select" aria-label="Sayı seç"></select>
+
+        <div class="lang-group" role="group" aria-label="Dil seçimi">
+          <button type="button" class="ctrl-btn lang-btn" data-lang="tr"><span class="lt">TR</span><span class="lf" aria-hidden="true">🇹🇷</span></button>
+          <button type="button" class="ctrl-btn lang-btn" data-lang="en"><span class="lt">ENG</span><span class="lf" aria-hidden="true">🇬🇧</span></button>
+          <button type="button" class="ctrl-btn lang-btn" data-lang="jp"><span class="lt">JP</span><span class="lf" aria-hidden="true">🇯🇵</span></button>
+        </div>
+
+        <button type="button" id="fontDown" class="ctrl-btn" title="Yazıyı küçült" aria-label="Yazıyı küçült">Aa−</button>
+        <button type="button" id="fontUp" class="ctrl-btn" title="Yazıyı büyüt" aria-label="Yazıyı büyüt">Aa+</button>
+        <button type="button" id="themeBtn" class="ctrl-btn" title="Temayı değiştir" aria-label="Temayı değiştir">☾</button>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="toolbar-inner">
+        <div class="search-wrap">
+          <input id="searchInput" type="search" placeholder="Arşivde ara (ör. Honda, Yamaha, TÜİK)…" aria-label="Arşivde ara" autocomplete="off" />
+          <div id="searchResults" class="search-results" hidden></div>
+        </div>
+        <button type="button" id="toggleEmptyBtn" class="ctrl-btn toggle-empty" aria-pressed="false">Boş bölümleri göster</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="archiveBanner" class="archive-banner" hidden>
+    <span id="archiveBannerText"></span>
+    <button type="button" id="backLatestBtn" class="banner-btn">Son sayıya dön</button>
+  </div>
+
+  <nav id="catNav" class="cat-nav" aria-label="Bölüm kısayolları"></nav>
+
+  <main id="content" class="main-shell">
+    <div class="loading">Bülten yükleniyor…</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>© 2026 ccemboz.com</span>
+      <span id="updatedStamp"></span>
+      <div class="footer-links">
+        <a href="feed.xml">RSS</a>
+        <a href="https://www.instagram.com/ccemboz/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/in/ccemboz/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Görsel önizleme">
+    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Kapat">Kapat</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
