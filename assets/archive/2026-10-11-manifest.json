@@ -1,0 +1,101 @@
+{
+  "date": "2026-10-11",
+  "images": [
+    {
+      "id": "2026-10-11-00",
+      "asset": "assets/archive/2026-10-11-00-cutout-a8143fa52e94.webp",
+      "source_page": "https://www.rushlane.com/honda-adv160-brochure-out-new-details-revealed-12558129.html",
+      "original_image": "https://www.rushlane.com/wp-content/uploads/2026/10/Honda-ADV160-Brochure.jpeg",
+      "provider": "RushLane",
+      "prompt": "Exact photographic Honda ADV160 cutout from the source image; transparent background; preserve all visible product details and proportions.",
+      "transparent": true,
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "2026-10-11-01",
+      "asset": "assets/archive/2026-10-11-01-cutout-635b079734cc.webp",
+      "source_page": "https://www.rushlane.com/bajaj-sales-breakup-aug-2026-pulsar-chetak-platina-12557790.html",
+      "original_image": "https://www.rushlane.com/wp-content/uploads/2026/09/new-gen-classic-pulsar-review.jpg",
+      "provider": "RushLane",
+      "prompt": "Exact photographic two-bike Bajaj Pulsar cutout from the source image; transparent background; preserve both motorcycles and their arrangement.",
+      "transparent": true,
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "2026-10-11-02",
+      "asset": "assets/archive/2026-10-11-02-cutout-1628c7807a5d.webp",
+      "source_page": "https://www.bikewale.com/news/royal-enfield-flying-flea-c6-now-available-in-hyderabad/",
+      "original_image": "https://imgd.aeplcdn.com/642x336/n/cw/ec/191583/royalenfield-flying-flea-right-side-view0.jpeg?isig=0&isig=0&q=80",
+      "provider": "BikeWale",
+      "prompt": "Exact photographic Flying Flea C6 and rider cutout from the source image; transparent background; preserve the original angle and visible details.",
+      "transparent": true,
+      "size": [
+        1735,
+        906
+      ]
+    }
+  ],
+  "editorial_revision": {
+    "date": "2026-10-12",
+    "reference_issues": [
+      "2026-10-08",
+      "2026-10-09"
+    ],
+    "assets": [
+      {
+        "news_id": "2026-10-11-00",
+        "model": "Honda ADV160",
+        "image": "assets/archive/2026-10-11-00-editorial-ed5238191d5f.webp",
+        "dimensions": [
+          1374,
+          1145
+        ],
+        "alpha": true,
+        "style_reference": [
+          "2026-10-08",
+          "2026-10-09"
+        ],
+        "method": "built-in ImageGen edit with original source photograph and 9 October editorial style reference",
+        "prompt": "Preserve the exact source product, colors, geometry, logos and viewpoint. Clean transparent-alpha extraction with restrained warm-neutral lighting, delicate editorial edge texture, no background remnants or panels. Use the 9 October image only for style; mountains remain in the website CSS."
+      },
+      {
+        "news_id": "2026-10-11-01",
+        "model": "Bajaj Pulsar",
+        "image": "assets/archive/2026-10-11-01-editorial-42a91a4b7c32.webp",
+        "dimensions": [
+          1754,
+          1098
+        ],
+        "alpha": true,
+        "style_reference": [
+          "2026-10-08",
+          "2026-10-09"
+        ],
+        "method": "built-in ImageGen edit with original source photograph and 9 October editorial style reference",
+        "prompt": "Preserve the exact source product, colors, geometry, logos and viewpoint. Clean transparent-alpha extraction with restrained warm-neutral lighting, delicate editorial edge texture, no background remnants or panels. Use the 9 October image only for style; mountains remain in the website CSS."
+      },
+      {
+        "news_id": "2026-10-11-02",
+        "model": "Flying Flea C6",
+        "image": "assets/archive/2026-10-11-02-editorial-13e71d32c20b.webp",
+        "dimensions": [
+          920,
+          990
+        ],
+        "alpha": true,
+        "style_reference": [
+          "2026-10-08",
+          "2026-10-09"
+        ],
+        "method": "built-in ImageGen edit with original source photograph and 9 October editorial style reference",
+        "prompt": "Preserve the exact source product, colors, geometry, logos and viewpoint. Clean transparent-alpha extraction with restrained warm-neutral lighting, delicate editorial edge texture, no background remnants or panels. Use the 9 October image only for style; mountains remain in the website CSS."
+      }
+    ]
+  }
+}

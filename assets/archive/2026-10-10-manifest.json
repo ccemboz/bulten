@@ -1,0 +1,166 @@
+{
+  "method": "Original source photo + built-in ImageGen transparent cutout; shared newsletter surface and CSS mountain contours",
+  "images": [
+    {
+      "id": "2026-10-10-00",
+      "file": "assets/archive/2026-10-10-00-cutout-ba2b8177b89a.webp",
+      "original_image_url": "https://www.advpulse.com/wp-content/uploads/2026/10/bmw-f-450-gs-adventure-bike-specs-price-252-1024x682.jpg",
+      "original_image_source": "https://www.advpulse.com/adv-news/bmw-announces-us-pricing-and-more-details-on-the-2027-f-450-gs/",
+      "publisher": "ADV Pulse",
+      "method": "Built-in ImageGen edit: original source photo background extraction and cutout composition",
+      "prompt": "Use case: background-extraction. Asset type: premium editorial newsletter product photograph cutout. EDIT the attached original photo(s), not a new design. Primary request: precise dekupe/background removal and elegant scale/composition for a warm cream motorcycle newsletter. Output a real RGBA transparent landscape image about 3:2, NOT a checkerboard painted into pixels. Remove ALL backdrop; no cream/white fill, no frame, no border, no mountains, no graphic decoration. Those are supplied by the website underneath. Preserve actual source products/people faithfully: same geometry, camera angle, materials, colours, identity and visible brand markings. Use crisp clean antialiased contours and transparent space between spokes/components. Keep complete visible subjects inside canvas with 6–10% breathing room. Photographic fine detail, restrained natural contrast, no painting/cartoon look. No extra headings or fabricated badges. Existing photo credits on the retained subject should remain. BMW F 450 GS: isolate the exact entire blue-white-red motorcycle from Image 1. Keep its right-facing side profile, silver triangular fairing, silver trellis, twin engine, gold forks, spoked wheels, exhaust, BMW roundel and F 450 decal. Balanced large silhouette centred, both wheels and mirrors completely visible.",
+      "size": [
+        1536,
+        1024
+      ],
+      "ai_edited": true,
+      "transparent_cutout": true,
+      "alpha_preserved": true
+    },
+    {
+      "id": "2026-10-10-01",
+      "file": "assets/archive/2026-10-10-01-cutout-9add2f38ad85.webp",
+      "original_image_url": "https://www.rushlane.com/wp-content/uploads/2026/10/new-hero-xtreme-160r-teased-before-launch-cover.jpg",
+      "original_image_source": "https://www.rushlane.com/new-hero-xtreme-160r-teased-launch-soon-12557964.html",
+      "publisher": "RushLane",
+      "method": "Built-in ImageGen edit: original source photo background extraction and cutout composition",
+      "prompt": "Use case: background-extraction. Asset type: premium editorial newsletter product photograph cutout. EDIT the attached original photo(s), not a new design. Primary request: precise dekupe/background removal and elegant scale/composition for a warm cream motorcycle newsletter. Output a real RGBA transparent landscape image about 3:2, NOT a checkerboard painted into pixels. Remove ALL backdrop; no cream/white fill, no frame, no border, no mountains, no graphic decoration. Those are supplied by the website underneath. Preserve actual source products/people faithfully: same geometry, camera angle, materials, colours, identity and visible brand markings. Use crisp clean antialiased contours and transparent space between spokes/components. Keep complete visible subjects inside canvas with 6–10% breathing room. Photographic fine detail, restrained natural contrast, no painting/cartoon look. No extra headings or fabricated badges. Existing photo credits on the retained subject should remain. Hero teaser: extract ONLY the visible rear wheel/exhaust/swingarm detail and the gloved throttle hand. Arrange these two original close-up cutouts as a tasteful asymmetric horizontal composition with transparent negative space, rear assembly left about 60% and hand right about 35%. Preserve source teal lighting and exact mechanical shapes. Do not invent an entire bike or unseen parts; cropped components can end with gently feathered edges, not rectangle panels.",
+      "size": [
+        1536,
+        1024
+      ],
+      "ai_edited": true,
+      "transparent_cutout": true,
+      "alpha_preserved": true
+    },
+    {
+      "id": "2026-10-10-02",
+      "file": "assets/archive/2026-10-10-02-cutout-ec532c263d94.webp",
+      "original_image_url": "https://www.rushlane.com/wp-content/uploads/2026/10/bajaj-pulsar-ns125-launch-price-new-features-1.jpg",
+      "original_image_source": "https://www.rushlane.com/2026-bajaj-pulsar-ns125-first-look-new-colour-lcd-screen-12558018.html",
+      "publisher": "RushLane",
+      "method": "Built-in ImageGen edit: original source photo background extraction and cutout composition",
+      "prompt": "Use case: background-extraction. Asset type: premium editorial newsletter product photograph cutout. EDIT the attached original photo(s), not a new design. Primary request: precise dekupe/background removal and elegant scale/composition for a warm cream motorcycle newsletter. Output a real RGBA transparent landscape image about 3:2, NOT a checkerboard painted into pixels. Remove ALL backdrop; no cream/white fill, no frame, no border, no mountains, no graphic decoration. Those are supplied by the website underneath. Preserve actual source products/people faithfully: same geometry, camera angle, materials, colours, identity and visible brand markings. Use crisp clean antialiased contours and transparent space between spokes/components. Keep complete visible subjects inside canvas with 6–10% breathing room. Photographic fine detail, restrained natural contrast, no painting/cartoon look. No extra headings or fabricated badges. Existing photo credits on the retained subject should remain. Bajaj Pulsar NS125: isolate the exact black/graphite and neon-yellow motorcycle in the source three-quarter angle. Preserve NS125 graphics, silver conventional telescopic fork, red monoshock, cast wheels, rear drum, exact headlamp and chassis. Large centred silhouette, unclipped wheel rims and tail.",
+      "size": [
+        1536,
+        1024
+      ],
+      "ai_edited": true,
+      "transparent_cutout": true,
+      "alpha_preserved": true
+    },
+    {
+      "id": "2026-10-10-03",
+      "file": "assets/archive/2026-10-10-03-cutout-fce8cf435cca.webp",
+      "original_image_url": "https://www.rushlane.com/wp-content/uploads/2026/10/new-harley-davidson-sprint-440-teased-cover.jpg",
+      "original_image_source": "https://www.rushlane.com/harley-davidson-sprint-440-new-teaser-out-gets-cruiser-design-12557957.html",
+      "publisher": "RushLane",
+      "method": "Built-in ImageGen edit: original source photo background extraction and cutout composition",
+      "prompt": "Use case: background-extraction. Asset type: premium editorial newsletter product photograph cutout. EDIT the attached original photo(s), not a new design. Primary request: precise dekupe/background removal and elegant scale/composition for a warm cream motorcycle newsletter. Output a real RGBA transparent landscape image about 3:2, NOT a checkerboard painted into pixels. Remove ALL backdrop; no cream/white fill, no frame, no border, no mountains, no graphic decoration. Those are supplied by the website underneath. Preserve actual source products/people faithfully: same geometry, camera angle, materials, colours, identity and visible brand markings. Use crisp clean antialiased contours and transparent space between spokes/components. Keep complete visible subjects inside canvas with 6–10% breathing room. Photographic fine detail, restrained natural contrast, no painting/cartoon look. No extra headings or fabricated badges. Existing photo credits on the retained subject should remain. Harley-Davidson Sprint teaser: extract the two actual dark motorcycle close-ups, front handlebar/round headlamp assembly left and tank/engine/handlebar fragment right. Keep hidden areas dark and the source's exact visible outlines. Make elegantly separated vignette cutouts on transparency, with natural feathered endings at cropped fragment edges; NO BLACK RECTANGULAR PANELS and no invented full model. Preserve teaser darkness without a solid background box.",
+      "size": [
+        1536,
+        1024
+      ],
+      "ai_edited": true,
+      "transparent_cutout": true,
+      "alpha_preserved": true
+    },
+    {
+      "id": "2026-10-10-04",
+      "file": "assets/archive/2026-10-10-04-cutout-fefe9ec96124.webp",
+      "original_image_url": "https://ultimatemotorcycling.com/wp-content/uploads/2026/10/xpd-x-venture-h2out-boots-review-2.webp",
+      "original_image_source": "https://ultimatemotorcycling.com/2026/10/10/xpd-x-venture-h2out-boots-long-term-test/",
+      "publisher": "Ultimate Motorcycling",
+      "method": "Built-in ImageGen edit: original source photo background extraction and cutout composition",
+      "prompt": "Use case: background-extraction. Asset type: premium editorial newsletter product photograph cutout. EDIT the attached original photo(s), not a new design. Primary request: precise dekupe/background removal and elegant scale/composition for a warm cream motorcycle newsletter. Output a real RGBA transparent landscape image about 3:2, NOT a checkerboard painted into pixels. Remove ALL backdrop; no cream/white fill, no frame, no border, no mountains, no graphic decoration. Those are supplied by the website underneath. Preserve actual source products/people faithfully: same geometry, camera angle, materials, colours, identity and visible brand markings. Use crisp clean antialiased contours and transparent space between spokes/components. Keep complete visible subjects inside canvas with 6–10% breathing room. Photographic fine detail, restrained natural contrast, no painting/cartoon look. No extra headings or fabricated badges. Existing photo credits on the retained subject should remain. Xpd boot: extract the exact boot and its small supporting footpeg, omitting the surrounding engine, frame and road. Keep the foot inside and original angle, Xpd logo, H2OUT tab, leather grain, seams and side flap. The leg must terminate near the source top edge with a tasteful feathered crop. A single large diagonal boot silhouette with generous transparent breathing room, not invented standalone boot design.",
+      "size": [
+        1536,
+        1024
+      ],
+      "ai_edited": true,
+      "transparent_cutout": true,
+      "alpha_preserved": true
+    },
+    {
+      "id": "2026-10-10-05",
+      "file": "assets/archive/2026-10-10-05-cutout-9381e527bdbf.webp",
+      "original_image_url": "https://www.visordown.com/sites/default/files/2026-10/site-image-resize-2026-10-09t131505.095.png?width=1600&aspect_ratio=16:9",
+      "original_image_source": "https://www.visordown.com/news/honda-bmw-royal-enfield-shake-best-selling-motorcycle-trends-september",
+      "publisher": "Visordown",
+      "method": "Built-in ImageGen edit: original source photo background extraction and cutout composition",
+      "prompt": "Use case: background-extraction. Asset type: premium editorial newsletter product photograph cutout. EDIT the attached original photo(s), not a new design. Primary request: precise dekupe/background removal and elegant scale/composition for a warm cream motorcycle newsletter. Output a real RGBA transparent landscape image about 3:2, NOT a checkerboard painted into pixels. Remove ALL backdrop; no cream/white fill, no frame, no border, no mountains, no graphic decoration. Those are supplied by the website underneath. Preserve actual source products/people faithfully: same geometry, camera angle, materials, colours, identity and visible brand markings. Use crisp clean antialiased contours and transparent space between spokes/components. Keep complete visible subjects inside canvas with 6–10% breathing room. Photographic fine detail, restrained natural contrast, no painting/cartoon look. No extra headings or fabricated badges. Existing photo credits on the retained subject should remain. Two motorcycle comparison: isolate the exact BMW R1300GS in Image1 and the exact leaning Honda CB1000GT AND its original helmeted rider in Image2. Create a refined two-object composition on a transparent canvas: BMW slightly larger on left and Honda/right rider on right, with ample separation. Preserve both angles, all engines, wheels, colours, windscreens and luggage. No road, sky, landscape, divider or rectangular photograph panels.",
+      "size": [
+        1536,
+        1024
+      ],
+      "ai_edited": true,
+      "additional_original_image_url": "https://www.visordown.com/sites/default/files/2025-11/223881_honda_cb1000gt_ym26_3440_jpg.jpg?width=1600",
+      "transparent_cutout": true,
+      "alpha_preserved": true
+    },
+    {
+      "id": "2026-10-10-06",
+      "file": "assets/archive/2026-10-10-06-cutout-2aaa78c1cfdc.webp",
+      "original_image_url": "https://www.rushlane.com/wp-content/uploads/2026/10/triumph-bonneville-400-vs-rivals-cover.jpg",
+      "original_image_source": "https://www.rushlane.com/triumph-bonneville-400-vs-rivals-compared-classic-350-cb350-cb500-12557763.html",
+      "publisher": "RushLane",
+      "method": "Built-in ImageGen edit: original source photo background extraction and cutout composition",
+      "prompt": "Use case: background-extraction. Asset type: premium editorial newsletter product photograph cutout. EDIT the attached original photo(s), not a new design. Primary request: precise dekupe/background removal and elegant scale/composition for a warm cream motorcycle newsletter. Output a real RGBA transparent landscape image about 3:2, NOT a checkerboard painted into pixels. Remove ALL backdrop; no cream/white fill, no frame, no border, no mountains, no graphic decoration. Those are supplied by the website underneath. Preserve actual source products/people faithfully: same geometry, camera angle, materials, colours, identity and visible brand markings. Use crisp clean antialiased contours and transparent space between spokes/components. Keep complete visible subjects inside canvas with 6–10% breathing room. Photographic fine detail, restrained natural contrast, no painting/cartoon look. No extra headings or fabricated badges. Existing photo credits on the retained subject should remain. Four motorcycle comparison: isolate all four EXACT source bikes and preserve their colour/details/angle. Green Triumph top-left, black Royal Enfield top-right, black Honda CB500 bottom-left, beige Honda CB350 bottom-right. Arrange a clean balanced two-by-two cutout composition with consistent visual scale and transparent negative space. No rectangles, divider, white grid, no substituted hybrid models.",
+      "size": [
+        1536,
+        1024
+      ],
+      "ai_edited": true,
+      "transparent_cutout": true,
+      "alpha_preserved": true
+    },
+    {
+      "id": "2026-10-10-07",
+      "file": "assets/archive/2026-10-10-07-cutout-d591328b57be.webp",
+      "original_image_url": "https://www.rushlane.com/wp-content/uploads/2026/10/bajaj-adv-in-multiple-engine-cc-option-confirmed-launch.jpeg",
+      "original_image_source": "https://www.rushlane.com/bajaj-adv-launch-with-multiple-engine-options-brazil-head-confirms-12557962.html",
+      "publisher": "RushLane",
+      "method": "Built-in ImageGen edit: original source photo background extraction and cutout composition",
+      "prompt": "Use case: background-extraction. Asset type: premium editorial newsletter product photograph cutout. EDIT the attached original photo(s), not a new design. Primary request: precise dekupe/background removal and elegant scale/composition for a warm cream motorcycle newsletter. Output a real RGBA transparent landscape image about 3:2, NOT a checkerboard painted into pixels. Remove ALL backdrop; no cream/white fill, no frame, no border, no mountains, no graphic decoration. Those are supplied by the website underneath. Preserve actual source products/people faithfully: same geometry, camera angle, materials, colours, identity and visible brand markings. Use crisp clean antialiased contours and transparent space between spokes/components. Keep complete visible subjects inside canvas with 6–10% breathing room. Photographic fine detail, restrained natural contrast, no painting/cartoon look. No extra headings or fabricated badges. Existing photo credits on the retained subject should remain. Bajaj camouflaged ADV: extract the source motorcycles WITH their actual two helmeted riders, retaining black-and-white camouflage, spoked wheels, fork gaiters, rear cases, original poses and clothing. Two elegant cutout silhouettes side by side with breathing room. Remove street/bus/building backgrounds ONLY. Do not reveal concealed details or invent a production model.",
+      "size": [
+        1536,
+        1024
+      ],
+      "ai_edited": true,
+      "transparent_cutout": true,
+      "alpha_preserved": true
+    },
+    {
+      "id": "2026-10-10-08",
+      "file": "assets/archive/2026-10-10-08-cutout-31021b43ad9d.webp",
+      "original_image_url": "https://premedia.vneconomy.vn/files/uploads/2026/10/09/4dc93b9ca5084ea29403fec6c4363167-125738.jpg?w=1200&h=630&mode=crop",
+      "original_image_source": "https://en.vneconomy.vn/vietnam-motorcycle-market-up-104-percent-in-third-quarter.htm",
+      "publisher": "VnEconomy",
+      "method": "Built-in ImageGen edit: original source photo background extraction and cutout composition",
+      "prompt": "Use case: background-extraction. Asset type: premium editorial newsletter product photograph cutout. EDIT the attached original photo(s), not a new design. Primary request: precise dekupe/background removal and elegant scale/composition for a warm cream motorcycle newsletter. Output a real RGBA transparent landscape image about 3:2, NOT a checkerboard painted into pixels. Remove ALL backdrop; no cream/white fill, no frame, no border, no mountains, no graphic decoration. Those are supplied by the website underneath. Preserve actual source products/people faithfully: same geometry, camera angle, materials, colours, identity and visible brand markings. Use crisp clean antialiased contours and transparent space between spokes/components. Keep complete visible subjects inside canvas with 6–10% breathing room. Photographic fine detail, restrained natural contrast, no painting/cartoon look. No extra headings or fabricated badges. Existing photo credits on the retained subject should remain. Vietnam factory: extract the original scooter WITH both original assembly workers, preserve their exact faces, poses, gloves, gray uniforms and the black scooter's headlamp/body. Remove factory surroundings. Use a flowing group silhouette on transparency; lower-body crop may be gently feathered to avoid hard horizontal rectangular edge. Preserve original scene action and product identity.",
+      "size": [
+        1536,
+        1024
+      ],
+      "ai_edited": true,
+      "transparent_cutout": true,
+      "alpha_preserved": true
+    },
+    {
+      "id": "2026-10-10-09",
+      "file": "assets/archive/2026-10-10-09-cutout-d143b6b3f587.webp",
+      "original_image_url": "https://www.rushlane.com/wp-content/uploads/2024/10/tvs-iqube-discounts-sales.jpg",
+      "original_image_source": "https://www.rushlane.com/electric-2w-sales-sep-2026-tvs-bajaj-ather-hero-ola-12557809.html",
+      "publisher": "RushLane",
+      "method": "Built-in ImageGen edit: original source photo background extraction and cutout composition",
+      "prompt": "Use case: background-extraction. Asset type: premium editorial newsletter product photograph cutout. EDIT the attached original photo(s), not a new design. Primary request: precise dekupe/background removal and elegant scale/composition for a warm cream motorcycle newsletter. Output a real RGBA transparent landscape image about 3:2, NOT a checkerboard painted into pixels. Remove ALL backdrop; no cream/white fill, no frame, no border, no mountains, no graphic decoration. Those are supplied by the website underneath. Preserve actual source products/people faithfully: same geometry, camera angle, materials, colours, identity and visible brand markings. Use crisp clean antialiased contours and transparent space between spokes/components. Keep complete visible subjects inside canvas with 6–10% breathing room. Photographic fine detail, restrained natural contrast, no painting/cartoon look. No extra headings or fabricated badges. Existing photo credits on the retained subject should remain. TVS iQube: extract the four exact source scooters as a coherent group, brown/slate/red/ivory, preserve their angular horizontal headlight strips, black front panels, body contours and wheels. Remove pavement and other background. Balance row composition and clean edges on transparency, no invented model parts or changed badges.",
+      "size": [
+        1536,
+        1024
+      ],
+      "ai_edited": true,
+      "transparent_cutout": true,
+      "alpha_preserved": true
+    }
+  ]
+}
