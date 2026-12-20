@@ -2,9 +2,17 @@
 """
 Google Drive -> bulten.ccemboz.com statik site senkronizasyon ve indeksleme betiği.
 
-Kullanım:
-  python scripts/sync_drive.py --sync           # Drive'dan yeni YYYY-MM-DD.json dosyalarını indirir + indeks/RSS üretir
-  python scripts/sync_drive.py --local-rebuild  # Yalnızca mevcut b/ klasöründeki JSON'lardan indeks/RSS üretir
+Drive klasöründen şunları otomatik çeker:
+  - YYYY-MM-DD.json            -> b/YYYY-MM-DD.json
+  - motogp-seed.json           -> motogp-seed.json
+  - wsbk-seed.json             -> wsbk-seed.json
+  - YYYY-MM-DD-XX-*.webp       -> assets/archive/YYYY-MM-DD-XX-*.webp
+
+Ve şunları otomatik yeniden üretir:
+  - b/index.json
+  - b/search-index.json
+  - assets/archive/index.json
+  - feed.xml
 """
 
 from __future__ import annotations
@@ -16,6 +24,7 @@ import io
 import json
 import os
 import re
+from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List
@@ -23,7 +32,10 @@ from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "b"
+ARCHIVE_IMG_DIR = ROOT / "assets" / "archive"
 DATE_FILE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})\.json$")
+IMG_FILE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-(\d{2})(.*)\.webp$", re.IGNORECASE)
+SEED_FILES = {"motogp-seed.json", "wsbk-seed.json"}
 TAG_RE = re.compile(r"<[^>]+>")
 
 
@@ -37,10 +49,20 @@ def sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def download_drive_file(service, file_id: str) -> bytes:
+    from googleapiclient.http import MediaIoBaseDownload
+    request = service.files().get_media(fileId=file_id)
+    buf = io.BytesIO()
+    downloader = MediaIoBaseDownload(buf, request)
+    done = False
+    while not done:
+        _, done = downloader.next_chunk()
+    return buf.getvalue()
+
+
 def sync_from_drive(folder_id: str, sa_json_str: str) -> List[str]:
     from google.oauth2 import service_account
     from googleapiclient.discovery import build
-    from googleapiclient.http import MediaIoBaseDownload
 
     creds_info = json.loads(sa_json_str)
     creds = service_account.Credentials.from_service_account_info(
@@ -50,6 +72,7 @@ def sync_from_drive(folder_id: str, sa_json_str: str) -> List[str]:
     service = build("drive", "v3", credentials=creds, cache_discovery=False)
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
+    ARCHIVE_IMG_DIR.mkdir(parents=True, exist_ok=True)
     downloaded: List[str] = []
     page_token = None
 
@@ -57,8 +80,8 @@ def sync_from_drive(folder_id: str, sa_json_str: str) -> List[str]:
         resp = (
             service.files()
             .list(
-                q=f"'{folder_id}' in parents and mimeType = 'application/json' and trashed = false",
-                fields="nextPageToken, files(id, name, md5Checksum, size, modifiedTime)",
+                q=f"'{folder_id}' in parents and trashed = false",
+                fields="nextPageToken, files(id, name, mimeType, md5Checksum, size, modifiedTime)",
                 pageSize=100,
                 pageToken=page_token,
             )
@@ -67,34 +90,41 @@ def sync_from_drive(folder_id: str, sa_json_str: str) -> List[str]:
 
         for item in resp.get("files", []):
             name = item.get("name", "")
-            if not DATE_FILE_RE.match(name):
+            remote_md5 = item.get("md5Checksum")
+
+            if DATE_FILE_RE.match(name):
+                dest = DATA_DIR / name
+                kind = "bulletin"
+            elif name in SEED_FILES:
+                dest = ROOT / name
+                kind = "seed"
+            elif IMG_FILE_RE.match(name):
+                dest = ARCHIVE_IMG_DIR / name
+                kind = "image"
+            else:
                 continue
 
-            dest = DATA_DIR / name
-            # Dosya zaten aynı MD5 ile yerelde varsa tekrar indirme
-            remote_md5 = item.get("md5Checksum")
             if dest.exists() and remote_md5:
                 local_md5 = hashlib.md5(dest.read_bytes()).hexdigest()
                 if local_md5 == remote_md5:
                     continue
 
-            request = service.files().get_media(fileId=item["id"])
-            buf = io.BytesIO()
-            downloader = MediaIoBaseDownload(buf, request)
-            done = False
-            while not done:
-                _, done = downloader.next_chunk()
+            raw = download_drive_file(service, item["id"])
 
-            raw = buf.getvalue()
-            # JSON geçerliliğini doğrula
-            parsed = json.loads(raw.decode("utf-8"))
-            if "panes" not in parsed or not isinstance(parsed["panes"], dict):
-                print(f"[ATLANDI] Geçersiz şema: {name}")
-                continue
+            if kind == "bulletin":
+                parsed = json.loads(raw.decode("utf-8"))
+                if "panes" not in parsed or not isinstance(parsed["panes"], dict):
+                    print(f"[ATLANDI] Geçersiz bülten şeması: {name}")
+                    continue
+            elif kind == "seed":
+                parsed = json.loads(raw.decode("utf-8"))
+                if "calendar" not in parsed:
+                    print(f"[ATLANDI] Geçersiz seed şeması: {name}")
+                    continue
 
             dest.write_bytes(raw)
             downloaded.append(name)
-            print(f"[İNDİRİLDİ] {name} ({len(raw)} bayt, sha256={sha256_bytes(raw)[:12]})")
+            print(f"[İNDİRİLDİ:{kind}] {name} ({len(raw)} bayt, sha256={sha256_bytes(raw)[:12]})")
 
         page_token = resp.get("nextPageToken")
         if not page_token:
@@ -139,31 +169,56 @@ def extract_articles(date_str: str, pane_html: str) -> List[Dict[str, str]]:
     return articles
 
 
+def img_rank(suffix: str) -> int:
+    if suffix == "-editorial-v2":
+        return 100
+    if suffix == "-editorial-v1":
+        return 95
+    if suffix.startswith("-editorial"):
+        return 90
+    if suffix == "":
+        return 80
+    if suffix.startswith("-photo"):
+        return 50
+    if suffix.startswith("-cutout"):
+        return 40
+    return 10
+
+
+def rebuild_archive_image_index() -> None:
+    if not ARCHIVE_IMG_DIR.exists():
+        return
+    by_day_idx: Dict[str, Dict[int, tuple]] = defaultdict(dict)
+    for p in sorted(ARCHIVE_IMG_DIR.glob("*.webp")):
+        m = IMG_FILE_RE.match(p.name)
+        if not m:
+            continue
+        day, idx_str, suffix = m.group(1), m.group(2), m.group(3)
+        idx = int(idx_str)
+        prev = by_day_idx[day].get(idx)
+        if prev is None or img_rank(suffix) > prev[0]:
+            by_day_idx[day][idx] = (img_rank(suffix), p.name)
+
+    index = {day: [by_day_idx[day][k][1] for k in sorted(by_day_idx[day])] for day in sorted(by_day_idx)}
+    (ARCHIVE_IMG_DIR / "index.json").write_text(
+        json.dumps(index, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(f"[GÖRSEL] {len(index)} gün, {sum(len(v) for v in index.values())} görsel indekslendi.")
+
+
 def rebuild_indexes() -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    days: List[str] = []
-    for path in sorted(DATA_DIR.iterdir()):
-        m = DATE_FILE_RE.match(path.name)
-        if m:
-            days.append(m.group(1))
-
-    days.sort()
+    days = sorted(m.group(1) for path in DATA_DIR.iterdir() if (m := DATE_FILE_RE.match(path.name)))
     latest = days[-1] if days else None
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    index_payload = {
-        "days": days,
-        "latest": latest,
-        "count": len(days),
-        "updated_at": now_iso,
-    }
     (DATA_DIR / "index.json").write_text(
-        json.dumps(index_payload, ensure_ascii=False, indent=2) + "\n",
+        json.dumps({"days": days, "latest": latest, "count": len(days), "updated_at": now_iso}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
 
     search_entries: List[Dict[str, str]] = []
-    # Son 14 sayıyı RSS'e koymak için hazırla
     recent_days = list(reversed(days[-14:]))
     rss_items: List[Dict[str, str]] = []
 
@@ -192,6 +247,7 @@ def rebuild_indexes() -> None:
     )
 
     write_rss(rss_items)
+    rebuild_archive_image_index()
     print(f"[TAMAM] {len(days)} sayı, {len(search_entries)} aranabilir haber indekslendi. Güncel sayı: {latest}")
 
 
@@ -219,8 +275,8 @@ def write_rss(items: List[Dict[str, str]]) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--sync", action="store_true", help="Google Drive API üzerinden yeni JSON dosyalarını çek")
-    parser.add_argument("--local-rebuild", action="store_true", help="Yalnızca yerel b/ klasöründen indeks ve RSS üret")
+    parser.add_argument("--sync", action="store_true")
+    parser.add_argument("--local-rebuild", action="store_true")
     args = parser.parse_args()
 
     if args.sync:

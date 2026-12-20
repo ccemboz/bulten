@@ -55,6 +55,6 @@
  panel.querySelector('.mg-series').addEventListener('click',event=>{const button=event.target.closest('[data-series]');if(!button||button.dataset.series===series)return;remember();series=button.dataset.series;render();update(series);});
  render(true);
  if(typeof changeLanguage==='function'){const original=changeLanguage;changeLanguage=function(l){remember();original(l);render();};}
- async function update(key=series){if(location.protocol==='file:')return;try{const r=await fetch('/api/'+key,{cache:'no-cache'});if(!r.ok)throw Error();const fresh=await r.json();if(fresh.schema!==1||!Array.isArray(fresh.calendar)||!fresh.standings)throw Error();datasets[key]=fresh;unavailable[key]=false;if(series===key){remember();render();}}catch{unavailable[key]=true;if(series===key){remember();render();}}}
+ async function update(key=series){if(location.protocol==='file:')return;try{const r=await fetch(key+'-seed.json',{cache:'no-cache'});if(!r.ok)throw Error();const fresh=await r.json();if(fresh.schema!==1||!Array.isArray(fresh.calendar)||!fresh.standings)throw Error();datasets[key]=fresh;unavailable[key]=false;if(series===key){remember();render();}}catch{unavailable[key]=true;if(series===key){remember();render();}}}
  update();setInterval(()=>{if(!document.hidden)update()},5*60*1000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()});
 })();

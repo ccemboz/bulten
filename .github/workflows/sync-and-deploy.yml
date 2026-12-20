@@ -51,10 +51,10 @@ jobs:
 
       - name: Değişen bülten ve indeks dosyalarını depoya kaydet
         run: |
-          if [ -n "$(git status --porcelain b/ feed.xml)" ]; then
+          if [ -n "$(git status --porcelain b/ feed.xml assets/archive/ motogp-seed.json wsbk-seed.json)" ]; then
             git config user.name "bulten-bot"
             git config user.email "bulten-bot@users.noreply.github.com"
-            git add b/ feed.xml
+            git add b/ feed.xml assets/archive/ motogp-seed.json wsbk-seed.json
             git commit -m "Otomatik güncelleme: bülten arşivi ve RSS ($(date -u +'%Y-%m-%d %H:%M UTC'))"
             git push
           else
