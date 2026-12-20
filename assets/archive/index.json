@@ -599,6 +599,7 @@
   },
   "2026-12-15": {
     "0": "2026-12-15-01-editorial-v1.webp",
+    "1": "2026-12-15-02-editorial-v1.webp",
     "2": "2026-12-15-03-editorial-v1.webp",
     "3": "2026-12-15-04-editorial-v1.webp",
     "4": "2026-12-15-05-editorial-v1.webp",
@@ -626,9 +627,14 @@
     "1": "2026-12-18-02-editorial-v1.webp",
     "2": "2026-12-18-03-editorial-v1.webp",
     "3": "2026-12-18-04-editorial-v1.webp",
+    "4": "2026-12-18-05-editorial-v1.webp",
+    "5": "2026-12-18-06-editorial-v1.webp",
     "6": "2026-12-18-07-editorial-v1.webp"
   },
   "2026-12-19": {
-    "2": "2026-12-19-03-editorial-v1.webp"
+    "0": "2026-12-19-01-editorial-v1.webp",
+    "1": "2026-12-19-02-editorial-v1.webp",
+    "2": "2026-12-19-03-editorial-v1.webp",
+    "3": "2026-12-19-04-editorial-v1.webp"
   }
 }
