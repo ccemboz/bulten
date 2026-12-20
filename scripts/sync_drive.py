@@ -185,6 +185,45 @@ def img_rank(suffix: str) -> int:
     return 10
 
 
+
+NAMED_DAY_IMAGES = {
+    "2026-10-16": {
+        "0": "2026-10-16-bmw-editorial-v2.webp",
+        "1": "2026-10-16-ducati-editorial-v2.webp",
+        "2": "2026-10-16-yamaha-editorial-v2.webp",
+        "3": "2026-10-16-cfmoto-editorial-v2.webp",
+        "4": "2026-10-16-dainese-editorial-v2.webp",
+        "5": "2026-10-16-sidi-editorial-v2.webp",
+        "6": "2026-10-16-roof-editorial-v2.webp",
+        "7": "2026-10-16-honda-editorial-v2.webp",
+        "8": "2026-10-16-turkiye-editorial-v2.webp",
+    },
+    "2026-10-17": {
+        "0": "2026-10-17-hero-editorial-v2.webp",
+        "1": "2026-10-17-royal-editorial-v2.webp",
+    },
+    "2026-10-18": {
+        "0": "2026-10-18-honda-editorial-v2.webp",
+        "1": "2026-10-18-kawasaki-editorial-v2.webp",
+        "2": "2026-10-18-race-editorial-v2.webp",
+    },
+    "2026-10-19": {
+        "0": "2026-10-19-rebel-editorial-v2.webp",
+        "1": "2026-10-19-race-editorial-v2.webp",
+    },
+    "2026-10-20": {
+        "0": "2026-10-20-kle-editorial-v2.webp",
+        "1": "2026-10-20-cfmoto-editorial-v1.webp",
+        "2": "2026-10-20-enfield-editorial-v1.webp",
+        "4": "2026-10-20-alpinestars-editorial-v1.webp",
+        "5": "2026-10-20-shark-editorial-v2.webp",
+        "6": "2026-10-20-honda-editorial-v1.webp",
+        "9": "2026-10-20-acem-editorial-v1.webp",
+        "10": "2026-10-20-racing-editorial-v1.webp",
+    },
+}
+
+
 def rebuild_archive_image_index() -> None:
     if not ARCHIVE_IMG_DIR.exists():
         return
@@ -210,6 +249,21 @@ def rebuild_archive_image_index() -> None:
             if art_idx >= 0:
                 mapping[str(art_idx)] = by_day_idx[day][k][1]
         index[day] = mapping
+    for day, named_map in NAMED_DAY_IMAGES.items():
+        valid_map = {k: v for k, v in named_map.items() if (ARCHIVE_IMG_DIR / v).exists()}
+        if valid_map:
+            index[day] = valid_map
+
+    # Haber sayısı dışına taşan eski/fazla görselleri (ör. 2026-10-15) filtrele
+    for day in list(index.keys()):
+        b_file = DATA_DIR / f"{day}.json"
+        if b_file.exists():
+            tr_html = json.loads(b_file.read_text(encoding="utf-8")).get("panes", {}).get("tr", "")
+            n_arts = len(re.findall(r"<article\b", tr_html, re.IGNORECASE))
+            index[day] = {k: v for k, v in index[day].items() if int(k) < n_arts}
+
+    index = dict(sorted(index.items()))
+
     (ARCHIVE_IMG_DIR / "index.json").write_text(
         json.dumps(index, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
