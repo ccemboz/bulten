@@ -199,7 +199,17 @@ def rebuild_archive_image_index() -> None:
         if prev is None or img_rank(suffix) > prev[0]:
             by_day_idx[day][idx] = (img_rank(suffix), p.name)
 
-    index = {day: [by_day_idx[day][k][1] for k in sorted(by_day_idx[day])] for day in sorted(by_day_idx)}
+    index = {}
+    for day in sorted(by_day_idx):
+        keys = sorted(by_day_idx[day])
+        # Eğer günde 00 dosyası varsa 0-tabanlı, yoksa 1-tabanlı (01 = 1. haber = index 0)
+        offset = 0 if 0 in by_day_idx[day] else 1
+        mapping = {}
+        for k in keys:
+            art_idx = k - offset
+            if art_idx >= 0:
+                mapping[str(art_idx)] = by_day_idx[day][k][1]
+        index[day] = mapping
     (ARCHIVE_IMG_DIR / "index.json").write_text(
         json.dumps(index, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",

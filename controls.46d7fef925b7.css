@@ -200,3 +200,8 @@ article figure.news-figure img {
     margin: 0 0 14px 0 !important;
   }
 }
+
+/* __HIDE_LEGEND__ */
+.legend, p.legend {
+  display: none !important;
+}
