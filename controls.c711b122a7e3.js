@@ -30,7 +30,7 @@ function isArchive(day, now=new Date()){
  return Number.isFinite(issue)&&issue<=today-2*86400000;
 }
 function paint(){const t=text[language];$('archiveTag').parentElement.hidden=!isArchive(current);$('readingControls').setAttribute('aria-label',t.size);$('smaller').title=t.down;$('smaller').setAttribute('aria-label',t.down);$('larger').title=t.up;$('larger').setAttribute('aria-label',t.up);$('edition').textContent=dateLabel(current);$('dateButton').setAttribute('aria-label',dateLabel(current));$('selectEdition').textContent=dateLabel(latest);const active=panes.find(p=>p.dataset.langPane===language),count=active.querySelectorAll('article').length,sections=active.querySelectorAll('section').length;$('storyCount').textContent=language==='tr'?`${count} HABER · ${sections} BÖLÜM`:language==='en'?`${count} STORIES · ${sections} SECTIONS`:`${count} 件の記事 · ${sections} セクション`;$('archiveText').textContent=language==='tr'?`${dateLabel(current)} tarihli bülteni görüntülüyorsunuz.`:language==='en'?`You are viewing the ${dateLabel(current)} edition.`:`${dateLabel(current)}号を表示しています。`;$('archiveBack').hidden=current===latest;$('archiveBack').textContent=t.back;renderCalendar();applyTheme();requestAnimationFrame(photoPositions)}
-const mastLines={tr:['CCemBoz.com'],en:['CCemBoz.com'],jp:['CCemBoz.com']};
+const mastLines={tr:['CCemBoz.com Bülten'],en:['CCemBoz.com Bülten'],jp:['CCemBoz.com Bülten']};
 const dateHints={tr:'Önceki sayılara erişmek için tıklayınız',en:'Click to view previous editions',jp:'過去の号を見るにはクリック'};
 function paintFooter(){
  const time=$('lastUpdated'),date=new Date(time.dateTime);
