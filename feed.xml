@@ -6,6 +6,13 @@
     <description>Günlük motosiklet sektörü haber bülteni (TR / EN / JP)</description>
     <language>tr</language>
     <item>
+      <title>Motosiklet Bülteni — 2026-12-24</title>
+      <link>https://bulten.ccemboz.com/?date=2026-12-24</link>
+      <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-24</guid>
+      <description>ABD Kongresi; Çin, Rusya, İran ve Kuzey Kore'ye bağlı yazılım ya da donanım taşıyan bağlantılı araçları yasaklayan yasayı onayladı. Yasak motosikletleri de kapsıyor, CFMOTO 2027 modellerinden bağlantı sistemini çıkardı. Honda CT125 Hunter Cub'ı Malezya'da 12.888 ringgitle (≈2.900 EUR / 3.100 USD) satışa sundu. Yamaha ise Japonya'da R1 ve R1M'yi Final Edition ile uğurluyor.</description>
+      <pubDate>Thu, 24 Dec 2026 01:00:00 +0300</pubDate>
+    </item>
+    <item>
       <title>Motosiklet Bülteni — 2026-12-23</title>
       <link>https://bulten.ccemboz.com/?date=2026-12-23</link>
       <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-23</guid>
@@ -95,13 +102,6 @@
       <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-11</guid>
       <description>Honda'da başkan değişiyor: Toshihiro Mibe nisanda yönetim kurulu başkanlığına geçecek, yerine 49 yaşındaki Mahito Shikama gelecek. Pakistan'da CD70 ve CG125 için bekleme listeleri uzadı. Harley-Davidson'ın elektrikli markası LiveWire iflas korumasına başvurdu, Harley de varlıklar için taban teklifi verdi. Norton'un çıplak V4'ü Manx, TVS'in Moto2 ortaklığı, kar yüzünden altı ilde getirilen motosiklet yasakları ve WorldSBK Valensiya testinin son günü bugünün diğer başlıkları.</description>
       <pubDate>Fri, 11 Dec 2026 01:00:00 +0300</pubDate>
-    </item>
-    <item>
-      <title>Motosiklet Bülteni — 2026-12-10</title>
-      <link>https://bulten.ccemboz.com/?date=2026-12-10</link>
-      <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-10</guid>
-      <description>Honda'nın İtalya'daki Atessa fabrikası 55. yılında ADV125 üretimine başladı ve sürücüsüz taşıma araçlarıyla çalışan esnek bir montaj alanı açtı. İtalya'da 2027 motosiklet teşviki ise küçülüyor: oranlar 10 puan düşüyor, motosikletler için başvuru portalının açılış tarihi hâlâ belli değil. MV Agusta'nın 130 adetlik Brutale 1000 ABT'si, LiveWire'ın yola çıkabilen küçük elektriklisi ve WorldSBK'nın Valensiya testi günün diğer başlıkları.</description>
-      <pubDate>Thu, 10 Dec 2026 01:00:00 +0300</pubDate>
     </item>
   </channel>
 </rss>
