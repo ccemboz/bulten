@@ -6,6 +6,13 @@
     <description>Günlük motosiklet sektörü haber bülteni (TR / EN / JP)</description>
     <language>tr</language>
     <item>
+      <title>Motosiklet Bülteni — 2026-12-26</title>
+      <link>https://bulten.ccemboz.com/?date=2026-12-26</link>
+      <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-26</guid>
+      <description>Noel günü haber akışı zayıf, bugünkü iki haber de Honda'dan. Honda Vietnam, 2027 SH350i'yi 153.890.000 dongdan (≈5.500 EUR / 5.900 USD) başlayan fiyatla açıkladı; satış 9 Ocak'ta başlıyor. Hindistan'da Rebel 300 kasımda 1.488 adetle 200-350 cc satış tablosuna ilk kez girdi.</description>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0300</pubDate>
+    </item>
+    <item>
       <title>Motosiklet Bülteni — 2026-12-25</title>
       <link>https://bulten.ccemboz.com/?date=2026-12-25</link>
       <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-25</guid>
@@ -95,13 +102,6 @@
       <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-13</guid>
       <description>Hafta sonu sakin geçti. Öne çıkan tek gelişme Honda'dan: ABD'de yayımlanan bir patent başvurusu, Africa Twin kökenli ikiz motoru elektrikli kompresörle gösteriyor. Honda'dan bir üretim açıklaması yok. Diğer bölümlerde yeni bir gelişme yok.</description>
       <pubDate>Sun, 13 Dec 2026 01:00:00 +0300</pubDate>
-    </item>
-    <item>
-      <title>Motosiklet Bülteni — 2026-12-12</title>
-      <link>https://bulten.ccemboz.com/?date=2026-12-12</link>
-      <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-12</guid>
-      <description>MotoGP 2027'de yarışları bir saat geç başlatıyor: sprint 16.00'ya, ana yarış 15.00'e kayıyor. Triumph, Speed Twin 1200'ün 750 adetlik Factory Custom versiyonunu tanıttı; Harley-Davidson da CVO Street Glide Limited'e 2027 için iki yeni boya verdi. Moto Guzzi V100 Mandello S'in yol testi, Endonezya'nın kasım satışları ve 1 Ocak'ta yürürlüğe girecek yeni plaka kuralları bugünün diğer başlıkları.</description>
-      <pubDate>Sat, 12 Dec 2026 01:00:00 +0300</pubDate>
     </item>
   </channel>
 </rss>
