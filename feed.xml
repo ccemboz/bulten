@@ -6,6 +6,13 @@
     <description>Günlük motosiklet sektörü haber bülteni (TR / EN / JP)</description>
     <language>tr</language>
     <item>
+      <title>Motosiklet Bülteni — 2026-12-27</title>
+      <link>https://bulten.ccemboz.com/?date=2026-12-27</link>
+      <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-27</guid>
+      <description>Noel tatili haber akışını yavaşlattı. Suzuki SV-7S'in Almanya fiyatı belli oldu: 7.199 euro. Ek masraflar dahil CB750 Hornet E-Clutch'tan 1.501 euro ucuz. KTM yeni nesil SX-F Factory Edition'ların Almanya fiyatlarını açıkladı, iki kez WorldSBK şampiyonu olan Álvaro Bautista da 2027'de MotoAmerica'ya geçiyor.</description>
+      <pubDate>Sun, 27 Dec 2026 01:00:00 +0300</pubDate>
+    </item>
+    <item>
       <title>Motosiklet Bülteni — 2026-12-26</title>
       <link>https://bulten.ccemboz.com/?date=2026-12-26</link>
       <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-26</guid>
@@ -95,13 +102,6 @@
       <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-14</guid>
       <description>Bugün öne çıkan yeni gelişme yok. Pazar günü motosiklet dünyası sessizdi: yeni model, test ya da resmî duyuru çıkmadı. Bu hafta gözler TÜİK'in kasım tescil verisinde; geçen yıl bu veri 17 Aralık'ta açıklanmıştı. MV Agusta için rakip teklif süresi de 21 Aralık'ta doluyor.</description>
       <pubDate>Mon, 14 Dec 2026 01:00:00 +0300</pubDate>
-    </item>
-    <item>
-      <title>Motosiklet Bülteni — 2026-12-13</title>
-      <link>https://bulten.ccemboz.com/?date=2026-12-13</link>
-      <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-13</guid>
-      <description>Hafta sonu sakin geçti. Öne çıkan tek gelişme Honda'dan: ABD'de yayımlanan bir patent başvurusu, Africa Twin kökenli ikiz motoru elektrikli kompresörle gösteriyor. Honda'dan bir üretim açıklaması yok. Diğer bölümlerde yeni bir gelişme yok.</description>
-      <pubDate>Sun, 13 Dec 2026 01:00:00 +0300</pubDate>
     </item>
   </channel>
 </rss>
