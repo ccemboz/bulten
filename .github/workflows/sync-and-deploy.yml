@@ -2,8 +2,12 @@ name: Sync Google Drive & Deploy to GitHub Pages
 
 on:
   schedule:
-    # Her gece 01:15 TRT (22:15 UTC) — 01:00 TRT'deki bülten üretiminden 15 dk sonra
+    # Her gece 01:15 TRT (22:15 UTC) — JSON bülten yayını
     - cron: '15 22 * * *'
+    # Her gece 01:45 TRT (22:45 UTC) — ChatGPT görselleri yüklendikten sonra otomatik senkron
+    - cron: '45 22 * * *'
+    # Her gece 02:30 TRT (23:30 UTC) — Geciken görseller için son yedek kontrol
+    - cron: '30 23 * * *'
   workflow_dispatch:
   push:
     branches: [ main ]
