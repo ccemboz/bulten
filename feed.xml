@@ -6,6 +6,13 @@
     <description>Günlük motosiklet sektörü haber bülteni (TR / EN / JP)</description>
     <language>tr</language>
     <item>
+      <title>Motosiklet Bülteni — 2026-12-31</title>
+      <link>https://bulten.ccemboz.com/?date=2026-12-31</link>
+      <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-31</guid>
+      <description>Yılın son gününde haber akışı zayıf. QJMotor, Almanya'da SRV12 adıyla satılan 125 cc V2 cruiser'ı Mart 2027'de Fransa'ya getiriyor. CFMOTO, Ducati'nin eski Superbike şefi Ernesto Marinelli'yi yol yarışları direktörü yaptı; hedef 2028'de WorldSBK'da tam sezon. Almanya'da trafik ölümleri azalıyor ama motosikletli ölümleri 2025 seviyesinde kalıyor.</description>
+      <pubDate>Thu, 31 Dec 2026 01:00:00 +0300</pubDate>
+    </item>
+    <item>
       <title>Motosiklet Bülteni — 2026-12-30</title>
       <link>https://bulten.ccemboz.com/?date=2026-12-30</link>
       <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-30</guid>
@@ -95,13 +102,6 @@
       <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-18</guid>
       <description>Marc Márquez'in Ducati'deki koltuğu Raúl Fernández'in oldu: İspanyol pilot 2027 ve 2028'de fabrika takımında Pedro Acosta'nın takım arkadaşı. Türkiye'de kasımda trafiğe kaydı yapılan motosiklet sayısı geçen yılın aynı ayına göre yüzde 32,4 azaldı. AB ülkeleri de Tesla'nın sürüş asistanına onay verdi; motosikletliler için asıl soru, sistemin iki tekerlileri ne kadar güvenilir biçimde algıladığı.</description>
       <pubDate>Fri, 18 Dec 2026 01:00:00 +0300</pubDate>
-    </item>
-    <item>
-      <title>Motosiklet Bülteni — 2026-12-17</title>
-      <link>https://bulten.ccemboz.com/?date=2026-12-17</link>
-      <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-17</guid>
-      <description>Honda'nın ABD'de aldığı bir patent, şerit takibini motosiklete taşıyor: sistem gerekirse direksiyona kendisi müdahale ediyor. İtalya'da Fantic ile motor üreticisi Minarelli, 20 milyon euroluk sermaye artırımıyla tek şirket oldu. Ducati ise 2026 şampiyonları Márquez ve Bulega için toplam 125 adetlik iki Panigale V4 R serisi çıkarıyor.</description>
-      <pubDate>Thu, 17 Dec 2026 01:00:00 +0300</pubDate>
     </item>
   </channel>
 </rss>
