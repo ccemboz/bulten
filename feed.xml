@@ -6,6 +6,13 @@
     <description>Günlük motosiklet sektörü haber bülteni (TR / EN / JP)</description>
     <language>tr</language>
     <item>
+      <title>Motosiklet Bülteni — 2027-01-02</title>
+      <link>https://bulten.ccemboz.com/?date=2027-01-02</link>
+      <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2027-01-02</guid>
+      <description>Yılın ilk gününde Hindistan'dan aralık satışları geldi. Honda 474.864 adetle yüzde 6 büyüdü, ihracatı yüzde 18 arttı. Royal Enfield 151.474 adetle tüm zamanların aylık rekorunu kırdı. İtalya'da benzinli motosikletlerin yıllık trafik vergisi (bollo) kalıcı olarak kalktı: Senato bütçe yasasını 29 Aralık'ta onayladı.</description>
+      <pubDate>Sat, 02 Jan 2027 01:00:00 +0300</pubDate>
+    </item>
+    <item>
       <title>Motosiklet Bülteni — 2027-01-01</title>
       <link>https://bulten.ccemboz.com/?date=2027-01-01</link>
       <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2027-01-01</guid>
@@ -95,13 +102,6 @@
       <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-20</guid>
       <description>Hafta sonu yeni model takvimi sessiz, sahne testlerin. Suzuki'nin SV650 motorlu crossover'ı SV-7GX, ABD'de gündelik kullanımda iyi not aldı ama sert sürüşte süspansiyon ve frenler eleştirildi. Triumph TF 250-E arazide kolay boğulmayan motoruyla öne çıktı. Alpinestars'ın kadın macera takımı Stella ST-7 V2 ise And Dağları'nda iki saatlik yağmurdan kuru çıktı.</description>
       <pubDate>Sun, 20 Dec 2026 01:00:00 +0300</pubDate>
-    </item>
-    <item>
-      <title>Motosiklet Bülteni — 2026-12-19</title>
-      <link>https://bulten.ccemboz.com/?date=2026-12-19</link>
-      <guid isPermaLink="true">https://bulten.ccemboz.com/?date=2026-12-19</guid>
-      <description>AB ile Hindistan serbest ticaret anlaşmasını imzaladı: Avrupa'dan Hindistan'a giden büyük motosikletlerde gümrük vergisi zamanla yüzde 10'a inecek, Hindistan'da üretilen motosikletler için Avrupa kapısı daha da açılıyor. Aprilia, 500 adetlik RSV4 Obscure Spe.Ed.'in fiyatını 30.990 euro olarak açıkladı. Honda'nın elektrikli scooter'ı QC3 ise Hindistan'da bayilere ulaştı.</description>
-      <pubDate>Sat, 19 Dec 2026 01:00:00 +0300</pubDate>
     </item>
   </channel>
 </rss>
